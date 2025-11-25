@@ -1,0 +1,194 @@
+{
+  "main": {
+    "id": "1267ed7d4992d910",
+    "type": "split",
+    "children": [
+      {
+        "id": "eed56e8f3a05d7a5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0edba54dc356ff1b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "civil-and-commercial/civil-code/第五编 婚姻家庭.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "第五编 婚姻家庭"
+            }
+          },
+          {
+            "id": "e5f100cd3ad3adda",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.10.3"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.10.3"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6c039da91e410d4b",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7792d95510b9150",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "930d70cbe605751d",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "59c5c6e1c1c2235e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "58db8d49b6d923f6",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9a36333ff0cef482",
+    "type": "split",
+    "children": [
+      {
+        "id": "f191cfafd3687dd2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "620a315bf79ef843",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "civil-and-commercial/civil-code/第五编 婚姻家庭.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "第五编 婚姻家庭 的反向链接列表"
+            }
+          },
+          {
+            "id": "e2e353d0f828aa66",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "civil-and-commercial/civil-code/第五编 婚姻家庭.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "第五编 婚姻家庭 的出链列表"
+            }
+          },
+          {
+            "id": "32805d0d55f6b9c1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "890510358e01d622",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "civil-and-commercial/civil-code/第五编 婚姻家庭.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "第五编 婚姻家庭 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "e5f100cd3ad3adda",
+  "lastOpenFiles": [
+    "civil-and-commercial/civil-code/第二编 物权.md",
+    "administrative/protection-of-wildlife/README.md",
+    "administrative/prevention-and-treatment-of-infections-diseases/README.md",
+    "administrative/environment-protection/README.md",
+    "administrative/compulsory education-law/README.md",
+    "administrative/administrative-penalty/README.md"
+  ]
+}
